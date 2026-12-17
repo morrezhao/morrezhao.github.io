@@ -13,7 +13,8 @@
 {% endif %}
 
 {% if post.collection == 'publications' %}
-  {% assign publication_year = post.date | default: "1900-01-01" | date: "%Y" %}
+  {% assign document_year = post.date | default: "1900-01-01" | date: "%Y" %}
+  {% assign publication_year = post.venue_year | default: document_year | append: "" %}
   {% assign paper_link_label = "Paper" %}
   {% if post.paperurl contains "openreview.net" %}
     {% assign paper_link_label = "OpenReview" %}

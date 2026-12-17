@@ -1,6 +1,7 @@
 ---
 title: "Ouroboros-Spatial: Closing the Data-Model Loop for Spatial Reasoning"
 collection: publications
+published: false
 permalink: /publication/2026-06-10-ouroboros-spatial
 excerpt: "Closing the data-model loop for spatial reasoning."
 date: 2026-06-10
